@@ -9,7 +9,7 @@
 
 ---
 
-## ⚡️ Highlights
+##  Highlights
 
 - **🔒 Strict Headphone Lock:** Queries macOS CoreAudio before emitting any sound. If you are using your Mac's built-in speakers or an external display, **it stays 100% silent**. It only speaks when AirPods, Bluetooth headphones, or wired headsets are active.
 - **🪙 0 AI Tokens & 0 API Keys:** Uses pre-rendered high-fidelity audio files. No cloud API keys or external subscriptions required.
